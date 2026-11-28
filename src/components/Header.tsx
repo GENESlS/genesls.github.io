@@ -67,7 +67,13 @@ export function Header({ cart, onToggleQuickBuy, quickBuyOpen = false, totalQuan
                 </form>
 
                 <nav className="right-section" aria-label="Main navigation">
-                    <Link className="header-nav-link header-shop-link" to="/contact">Contact</Link>
+                    <Link
+                        className="header-nav-link header-shop-link"
+                        to="/contact"
+                        onClick={() => window.scrollTo({ top: 0, left: 0 })}
+                    >
+                        Contact
+                    </Link>
                     <Link className="header-nav-link" to="/orders">Orders</Link>
                     {/*<Link className="header-nav-link header-contact-link" to="/contact">Contact</Link>*/}
                     <div className="cart-hover-area">
