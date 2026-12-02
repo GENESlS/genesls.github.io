@@ -1,25 +1,7 @@
-DISCLAIMER: This project began from a youtube tutorial video. Base code is provided by them. I expanded and improved upon the original work. AI tools are also used.
-
 Access to the page: <a href="https://genesls.github.io">CLICK HERE</a>
 
 <img width="1535" height="862" alt="image" src="https://github.com/user-attachments/assets/9c19f06d-06a4-4d76-8eb7-bc20f85901b4" />
 <br/>
-
-<pre>
-
-Source Video: https://www.youtube.com/watch?v=TtPXvEcE11E
-
-Credits to  @SuperSimpleDev       (https://www.youtube.com/@SuperSimpleDev)
-
-  
-My Contributions:
-
-Components: Chatbot, Quick Buy
-Pages: Contact, Product Detail
-Full Theme (Source: AI)
-Backend Server Mockup
-
-</pre>
 
 # Form & Field static storefront
 
@@ -46,3 +28,23 @@ and appropriate payment, email, inventory, and shipping services.
 <br/>
 <br/>
 <img width="1533" height="730" alt="image" src="https://github.com/user-attachments/assets/16a0321d-bb44-4aca-9ec1-dcb3b1b635da" />
+<br/>
+<br/>
+DISCLAIMER: This project began from a youtube tutorial video. Base code is provided by them. I expanded and improved upon the original work. AI tools are also used.
+<br/>
+<br/>
+<pre>
+
+Source Video: https://www.youtube.com/watch?v=TtPXvEcE11E
+
+Credits to  @SuperSimpleDev       (https://www.youtube.com/@SuperSimpleDev)
+
+  
+My Contributions:
+
+Components: Chatbot, Quick Buy
+Pages: Contact, Product Detail
+Full Theme (Source: AI)
+Backend Server Mockup
+
+</pre>
