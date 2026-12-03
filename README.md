@@ -1,15 +1,17 @@
+# Form & Field static storefront
+<br/>
 Access to the page: <a href="https://genesls.github.io">CLICK HERE</a>
-
+<br/>
+<br/>
 <img width="1535" height="862" alt="image" src="https://github.com/user-attachments/assets/9c19f06d-06a4-4d76-8eb7-bc20f85901b4" />
 <br/>
-
-# Form & Field static storefront
-
+<br/>
 This React + Vite storefront is a frontend-only showcase. The catalog is bundled
 with the app, while cart and order changes are stored in the current browser's
 `localStorage`. Mock requests are asynchronous so the existing loading and
 interaction behavior remains representative without a running API server.
-
+<br/>
+<br/>
 <img width="1534" height="730" alt="image" src="https://github.com/user-attachments/assets/454d81a8-72ff-4aae-8638-58fa8c3d3e49" />
 <br/>
 <br/>
